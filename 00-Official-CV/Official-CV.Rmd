@@ -125,12 +125,11 @@ read_csv(paste0(here(),"/assets/employment.csv")) |>
 ```
 
 ## Industry
-<!--
+
 Surveyor and construction site supervisor (August 1993 - March 1995) Topographical
 survey projects in Nuevo León, Mexico, sponsored by various Municipal Public Works Departments (Monterrey, Guadalupe, Santa Catarina), and by Mercedes-Benz.
--->
 
-Consultant (2015 - present) Environics Analytics, Toronto, Canada. 
+Consultant (2015 - 2026) Environics Analytics, Toronto, Canada. 
 
 # Honours
 
