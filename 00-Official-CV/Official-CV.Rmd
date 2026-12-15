@@ -1323,7 +1323,8 @@ intl_collabs <- ggraph(graph  |>
                        circular = TRUE) +
   geom_edge_fan(aes(alpha = weight)) +
   geom_node_label(aes(label = name,
-                      size = size)) +
+                      size = size),
+                  fill = "white") +
   scale_size_continuous(range = c(2.5, 4.5)) +
   theme_void() +
   theme(legend.position = "none")
